@@ -95,7 +95,7 @@
                 "parallelWriteHz": 20000000,
                 "rdPin": -1,
                 "readsOnMosi": true,
-                "rgbOrder": true,
+                "rgbOrder": false,
                 "rotation": "Landscape",
                 "rstPin": 40,
                 "scanlineSync": true,
