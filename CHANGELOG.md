@@ -14,5 +14,5 @@ alongside one that has them.
 - **Heltec Vision Master T190** (`heltec_vision_master_t190`): the 1.9"
   320x170 ST7789V3 display, its backlight, the BOOT and USER buttons as Tab
   and Enter, and the SX1262 LoRa radio, pins from Heltec's schematic.
-- `minEngine` 0.71.0. The buttons need deki-input's GPIO buttons, which are
-  new.
+- `minEngine` 0.71.1: the buttons need deki-input's GPIO buttons, new in
+  0.71.1.
