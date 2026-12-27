@@ -1,0 +1,15 @@
+{
+  "id": "deki-heltec-boards",
+  "displayName": "Heltec Boards",
+  "description": "Build targets for Heltec boards: Vision Master T190",
+  "minEngine": "0.71.0",
+  "requires": [
+    "deki-esp32-integration",
+    "deki-display",
+    "deki-input",
+    "deki-gpio",
+    "deki-spi",
+    "deki-lora"
+  ],
+  "features": []
+}

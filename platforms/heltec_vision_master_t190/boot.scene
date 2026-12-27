@@ -1,0 +1,256 @@
+{
+  "formatVersion": 1,
+  "objects": [
+    {
+      "active": true,
+      "children": [
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "high": false,
+                "pin": 7,
+                "settleMs": 20
+              },
+              "type": "DekiGpio::GpioPinSetup"
+            }
+          ],
+          "id": 700,
+          "name": "Panel Power (GPIO 7 low)",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "io2Pin": -1,
+                "io3Pin": -1,
+                "maxTransferBytes": 32768,
+                "misoPin": -1,
+                "mosiPin": 48,
+                "sclkPin": 38,
+                "spiHost": 1
+              },
+              "type": "DekiSpi::SPIBusComponent"
+            }
+          ],
+          "id": 701,
+          "name": "SPI Bus (SPI2: display)",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "asyncPresent": true,
+                "blInvert": false,
+                "blPin": 17,
+                "busType": "SPI",
+                "controller": "ST7789",
+                "csPin": 39,
+                "d0Pin": -1,
+                "d10Pin": -1,
+                "d11Pin": -1,
+                "d12Pin": -1,
+                "d13Pin": -1,
+                "d14Pin": -1,
+                "d15Pin": -1,
+                "d1Pin": -1,
+                "d2Pin": -1,
+                "d3Pin": -1,
+                "d4Pin": -1,
+                "d5Pin": -1,
+                "d6Pin": -1,
+                "d7Pin": -1,
+                "d8Pin": -1,
+                "d9Pin": -1,
+                "dcPin": 47,
+                "doubleBuffer": false,
+                "initSequence": "",
+                "invertColor": true,
+                "memoryHeight": 320,
+                "memoryWidth": 240,
+                "offsetX": 35,
+                "offsetY": 0,
+                "panelHeight": 320,
+                "panelWidth": 170,
+                "parallelWriteHz": 20000000,
+                "rdPin": -1,
+                "readsOnMosi": true,
+                "rgbOrder": true,
+                "rotation": "Landscape",
+                "rstPin": 40,
+                "scanlineSync": true,
+                "spiHost": 1,
+                "spiReadHz": 10000000,
+                "spiWriteHz": 80000000,
+                "swapBytes": false,
+                "tePin": -1,
+                "usePsram": false,
+                "wrPin": -1
+              },
+              "type": "DekiDisplay::DisplayPanelComponent"
+            }
+          ],
+          "id": 702,
+          "name": "Display (ST7789V3)",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "activeLow": true,
+                "debounceMs": 20,
+                "internalPull": true,
+                "key": "Tab",
+                "pin": 0
+              },
+              "type": "DekiInput::GpioButtonComponent"
+            }
+          ],
+          "id": 703,
+          "name": "BOOT Button (GPIO 0, Tab)",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "activeLow": true,
+                "debounceMs": 20,
+                "internalPull": true,
+                "key": "Enter",
+                "pin": 21
+              },
+              "type": "DekiInput::GpioButtonComponent"
+            }
+          ],
+          "id": 704,
+          "name": "USER Button (GPIO 21, Enter)",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        },
+        {
+          "active": true,
+          "children": [],
+          "components": [
+            {
+              "properties": {
+                "bandwidthKHz": 125,
+                "busyPin": 13,
+                "codingRate": 5,
+                "csPin": 8,
+                "dio1Pin": 14,
+                "dio2AsRfSwitch": true,
+                "dutyCyclePercent": 1.0,
+                "frequencyHz": 868100000,
+                "misoPin": 11,
+                "mosiPin": 10,
+                "resetPin": 12,
+                "sckPin": 9,
+                "spiHost": 2,
+                "spiHz": 8000000,
+                "spreadingFactor": 7,
+                "syncWord": 18,
+                "tcxoVoltage": 1.7999999523162842,
+                "txPowerDbm": 14
+              },
+              "type": "DekiLora::SX1262LoRaComponent"
+            }
+          ],
+          "id": 705,
+          "name": "LoRa (SX1262, SPI3)",
+          "transform": {
+            "rotation": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      "components": [
+        {
+          "properties": {
+            "setupComponents": [
+              {
+                "id": 700,
+                "typeId": 3968078442
+              },
+              {
+                "id": 701,
+                "typeId": 2470648303
+              },
+              {
+                "id": 702,
+                "typeId": 183569787
+              },
+              {
+                "id": 703,
+                "typeId": 2107315900
+              },
+              {
+                "id": 704,
+                "typeId": 2107315900
+              },
+              {
+                "id": 705,
+                "typeId": 3861937037
+              }
+            ]
+          },
+          "type": "Deki::PlatformSetupComponent"
+        }
+      ],
+      "id": 1,
+      "name": "Setup",
+      "transform": {
+        "rotation": 0.0,
+        "scaleX": 1.0,
+        "scaleY": 1.0,
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  ]
+}
